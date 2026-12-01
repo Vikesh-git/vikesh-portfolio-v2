@@ -6,7 +6,7 @@ A futuristic, immersive 3D developer portfolio built with modern frontend techno
 
 ## Live Demo
 
-Deployment coming soon.
+[Visit My Portfolio](https://vikesh-portfolio-v2.netlify.app/)
 
 ## Features
 
